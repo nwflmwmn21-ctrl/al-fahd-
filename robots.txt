@@ -1,0 +1,6 @@
+# AL-FAHD GROUP
+# https://nwflmwmn21-ctrl.github.io/al-fahd-/
+User-agent: *
+Allow: /
+
+Sitemap: https://nwflmwmn21-ctrl.github.io/al-fahd-/sitemap.xml
